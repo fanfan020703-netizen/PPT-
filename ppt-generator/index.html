@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPT 内容生成器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PPT 内容生成器</h1>
+
+        <div class="input-section">
+            <input type="text" id="slideTitle" placeholder="幻灯片标题">
+            <textarea id="slideContent" placeholder="幻灯片内容 (每行一个要点)"></textarea>
+
+            <div class="options-group">
+                <label for="slideStyle">幻灯片风格:</label>
+                <select id="slideStyle">
+                    <option value="default">默认</option>
+                    <option value="dark">深色模式</option>
+                </select>
+
+                <label for="slideLayout">排版模式:</label>
+                <select id="slideLayout">
+                    <option value="title-list">标题 + 列表</option>
+                    <option value="title-only">仅标题</option>
+                </select>
+            </div>
+            <button id="addSlideBtn">生成幻灯片</button>
+            <button id="clearSlidesBtn">清空幻灯片</button>
+        </div>
+
+        <div class="slides-preview">
+            <h2>幻灯片预览</h2>
+            <div id="slidesContainer" class="slides-grid">
+                <!-- 幻灯片将在这里动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
